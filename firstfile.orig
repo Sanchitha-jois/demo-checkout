@@ -1,0 +1,17 @@
+this is my first file using echo command
+some more contents...1
+line1
+line2..
+weird experimentation
+line 4
+line 5
+test line 3
+we are good
+#humans have both individual and collective response
+serve the needs
+3 way merge
+<<<<<<< HEAD
+page is gone
+=======
+404 page
+>>>>>>> long-feature
