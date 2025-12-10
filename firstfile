@@ -6,6 +6,7 @@ weird experimentation
 line 4
 line 5
 test line 3
+<<<<<<< HEAD
 we are good
 #humans have both individual and collective response
 serve the needs
@@ -14,3 +15,6 @@ serve the needs
 amend commit demo
 rebasing edit
 edit 2
+=======
+new change
+>>>>>>> origin/master
